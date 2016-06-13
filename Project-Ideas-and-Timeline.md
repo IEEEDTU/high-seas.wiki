@@ -2,7 +2,7 @@
 
 This is an ideas page for our API which shall be based on [Sails.js](http://sailsjs.org/documentation/concepts/) framework. Those who are completely new to node.js, they may read [Get Started Guide](http://sailsjs.org/get-started) on the Sails website.
 
-Because there are many concepts involved in creating a sustainable API, it would be nice to actually grasp those first, and then begin writing the code, which would really take minimal time. These would include :
+Because there are many concepts involved in creating a sustainable API, it would be nice to actually grasp those first, and then begin writing the code, which would really take minimal time. Feel free to add relevant links to this article. These would include :
 
 1. MVC architecture  
 2. Why build an API instead of a complete product which includes everything from frontend to backend?  
@@ -18,12 +18,12 @@ Following is a proposed timeline :
   * Becoming more familiar with git operations
   * Reading more about Objects in JavaScript
 * Week 2
-  * Setting up a database (MySQL? Redis? Mongo? I'm not really good with databases...)
+  * Setting up a database (MySQL? Redis? Mongo?)
   * Chalk out some sort of schema for the same. 
   * Division of work.
     * Policies/Authentication
     * Writing controllers (server side logic)
-    * Writing models (I've no idea about this though...)
+    * Writing models
     * Writing responses and services (Will we need them?)
 * Week 3
   * Doubt clearing and getting up to speed
